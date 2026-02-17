@@ -1,0 +1,68 @@
+.audio-control {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 52px;
+    height: 52px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 105, 180, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid rgba(255, 182, 193, 0.2);
+}
+
+.audio-icon {
+    font-size: 1.4rem;
+    position: relative;
+    z-index: 2;
+}
+
+.audio-ring {
+    position: absolute;
+    inset: -2px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 105, 180, 0.4);
+    animation: audioRing 2s ease-in-out infinite;
+}
+
+.audio-control:hover {
+    background: rgba(255, 105, 180, 0.4);
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.3);
+}
+
+@keyframes audioRing {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.5;
+    }
+
+    50% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .audio-control {
+        width: 44px;
+        height: 44px;
+        bottom: 16px;
+        right: 16px;
+    }
+
+    .audio-icon {
+        font-size: 1.2rem;
+    }
+}

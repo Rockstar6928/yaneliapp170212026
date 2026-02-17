@@ -1,0 +1,139 @@
+.counter-section {
+    padding: 80px 20px;
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.counter-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    color: #ffb6c1;
+    margin-bottom: 10px;
+    text-shadow: 0 0 20px rgba(255, 182, 193, 0.5);
+}
+
+.counter-subtitle {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 48px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    opacity: 1 !important;
+    animation: none !important;
+}
+
+.counter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.counter-card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 182, 193, 0.15);
+    border-radius: 24px;
+    padding: 28px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.counter-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(255, 105, 180, 0.2);
+    border-color: rgba(255, 182, 193, 0.3);
+}
+
+.counter-emoji {
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+}
+
+.counter-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #ff69b4, #ffd700, #ff69b4);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientShift 3s ease infinite;
+}
+
+.counter-label {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.45);
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    font-weight: 500;
+}
+
+@keyframes gradientShift {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    .counter-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+    }
+
+    .counter-title {
+        font-size: 2.2rem;
+    }
+
+    .counter-value {
+        font-size: 2.2rem;
+    }
+
+    .counter-card {
+        padding: 22px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .counter-section {
+        padding: 50px 15px;
+    }
+
+    .counter-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .counter-title {
+        font-size: 1.8rem;
+    }
+
+    .counter-value {
+        font-size: 1.8rem;
+    }
+
+    .counter-card {
+        padding: 18px 12px;
+        border-radius: 18px;
+    }
+
+    .counter-emoji {
+        font-size: 1.2rem;
+    }
+
+    .counter-subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 32px;
+    }
+}
